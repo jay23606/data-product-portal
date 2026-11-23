@@ -1,5 +1,6 @@
 export enum TagTypes {
     DataProduct = 'DataProduct',
+    DataProductSearch = 'DataProductSearch',
     Exploration = 'Exploration',
     DataProductRoleAssignments = 'DataProductRoleAssignments',
     GlobalRoleAssignments = 'GlobalRoleAssignments',
